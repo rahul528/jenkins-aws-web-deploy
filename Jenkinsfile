@@ -16,7 +16,7 @@ pipeline {
         sh 'tar -czf website.tar.gz index.html'
       }
     }
-    stage(Test'){
+    stage('Test'){
           steps{
             echo 'Validating website integrity...'
             sh 'test -f index.html'
