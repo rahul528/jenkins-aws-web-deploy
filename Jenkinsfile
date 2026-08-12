@@ -32,7 +32,7 @@ pipeline {
     stage('Verify'){
       steps {
         echo 'Verifying live deployment HTTP response...'
-        sh 'curl -sIL http://localhost | grep "200 OK"
+        sh 'curl -sIL http://localhost | grep "200 OK"'
       }
     }
   }
